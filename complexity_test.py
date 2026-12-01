@@ -1,6 +1,6 @@
 """
 Big O test using big-O-calculator (the tool from the Week 5 lecture)
-Install it first:   pip install big-O-calculator
+Install it first:   pip install big-O-calculator --no-deps
 
 The calculator runs each function on lists of size 10, 100, 1,000,
 10,000 and 100,000, times how long it takes, and reports which
@@ -11,6 +11,7 @@ from bigO import BigO
 from blocked_ip_checker import merge_sort, binary_search
 
 lib = BigO()
+lib._is_window = False   # Turn off Windows pop-up notifications
 
 # ---------- Merge sort ----------
 # Test on random, already sorted, and reversed lists.

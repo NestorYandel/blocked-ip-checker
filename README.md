@@ -27,7 +27,7 @@ Type an IP address to check it. Type `q` to quit.
 To run the Big O test:
 
 ```
-pip install big-O-calculator
+pip install big-O-calculator --no-deps
 python complexity_test.py
 ```
 
